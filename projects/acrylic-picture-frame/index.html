@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="itsjute-lab">
+<title>Acrylic Picture Frame · itsjute</title>
+<meta name="description" content="A laser-cut acrylic picture frame with a magnetic cover pane, fully parametric for any photo size. Try the web configurator to get cut files for LightBurn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="application/atom+xml" title="Journal" href="../../feed.xml">
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<a class="brand" href="../../index.html">Julian — itsjute</a>
+<nav aria-label="Main">
+<a href="../../projects/index.html">Projects</a>
+<a href="../../journal/index.html">Journal</a>
+<a href="../../index.html#about">About</a>
+<a href="https://github.com/itsjute">GitHub</a>
+</nav>
+</header>
+<main>
+<article class="project-page">
+<header class="page-head">
+<span class="kicker">Laser &#183; active &#183; since November 2026</span>
+<h1 class="big"><span style="view-transition-name: title-acrylic-picture-frame">Acrylic Picture Frame</span></h1>
+<div class="lead"><p>A laser-cut acrylic picture frame with a magnetic cover pane, fully parametric for any photo size. Try the <a href="https://itsjute.github.io/acrylic-picture-frame/">web configurator</a> to get cut files for LightBurn.</p></div>
+<a href="https://github.com/itsjute/acrylic-picture-frame">github.com/itsjute/acrylic-picture-frame</a>
+</header>
+<figure class="cover" style="view-transition-name: media-acrylic-picture-frame"><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-11-20-acryl-bilderrahmen/acrylic-picture-frame-bdd9fa98.jpg" alt=""></figure>
+<section class="block rule">
+<h2 class="label">Build log</h2>
+<article class="log-entry reveal"><div class="date">9 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-09-acrylic-picture-frame-web-configurator-on-github-pages/index.html">Web configurator on GitHub Pages</a></h3><div class="prose"><ul><li>A one-page configurator built with Three.js: pick a photo size, orbit the frame in a small photo-studio set, lift the cover pane, and switch to the cut sheets drawn to scale.</li><li>The export button zips DXF and SVG cut files for LightBurn, a GLB of the assembly and STL files of each part.</li><li>Live at <a href="https://itsjute.github.io/acrylic-picture-frame/">itsjute.github.io/acrylic-picture-frame</a>.</li></ul>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">9 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-09-acrylic-picture-frame-photo-size-drives-the-whole-model/index.html">Photo size drives the whole model</a></h3><div class="prose"><ul><li>Every dimension now follows from the photo width and height; a format table in SolidCraft holds the usual print sizes from A6 to 30x40, portrait, landscape and square.</li><li><code>export-cut-files.ps1</code> writes the cut files for any size through the SolidCraft command line, without changing the model.</li><li>Magnets are 1 mm thick, so the engraved pockets are 1 mm deep.</li></ul>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">20 Nov 2026</div><div class="log-main"><h3><a href="../../journal/2026-11-20-acrylic-picture-frame-parametric-model-and-lightburn-cut-files/index.html">Parametric model and LightBurn cut files</a></h3><div class="prose"><figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-11-20-acryl-bilderrahmen/acrylic-picture-frame-bdd9fa98.jpg" alt="Acrylic picture frame with an A6 postcard" loading="lazy"><figcaption>Acrylic picture frame with an A6 postcard</figcaption></figure>
+<ul><li>Modelled from photos and measurements: 155 &#215; 205 &#215; 40 mm outside, 3 mm orange acrylic, the back panel 26 mm behind the front edge, a cover pane with 10 mm gap to the frame.</li><li>Rebuilt the frame as four butt-glued plates instead of a mitred box, since everything is laser-cut from sheet.</li><li>Magnet pockets are blind holes made by area engraving; the cut sketches export to DXF with a cut layer and a cyan engrave layer for LightBurn.</li></ul>
+</div></div></article>
+</section>
+</article>
+</main>
+<footer class="site-footer">
+<span>© 2026 Julian · itsjute</span>
+<span>Updated 9 December 2026</span>
+</footer>
+</div>
+</body>
+</html>
