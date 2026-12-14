@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="itsjute-lab">
+<title>Dowel Dome Connectors · itsjute</title>
+<meta name="description" content="Organic, 3D-printable hubs for geodesic domes and polyhedra built from wooden dowels, with sockets that keep their exact fit however the shape is tuned. Try the generator to get STL files, a cut list …">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="application/atom+xml" title="Journal" href="../../feed.xml">
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+<a class="brand" href="../../index.html">Julian — itsjute</a>
+<nav aria-label="Main">
+<a href="../../projects/index.html">Projects</a>
+<a href="../../journal/index.html">Journal</a>
+<a href="../../index.html#about">About</a>
+<a href="https://github.com/itsjute">GitHub</a>
+</nav>
+</header>
+<main>
+<article class="project-page">
+<header class="page-head">
+<span class="kicker">3D Printing &#183; active &#183; since December 2026</span>
+<h1 class="big"><span style="view-transition-name: title-dowel-dome-connectors">Dowel Dome Connectors</span></h1>
+<div class="lead"><p>Organic, 3D-printable hubs for geodesic domes and polyhedra built from wooden dowels, with sockets that keep their exact fit however the shape is tuned. Try the <a href="https://itsjute.github.io/dowel-dome-connectors/">generator</a> to get STL files, a cut list and a parts list for your dome.</p></div>
+<a href="https://github.com/itsjute/dowel-dome-connectors">github.com/itsjute/dowel-dome-connectors</a>
+</header>
+<figure class="cover" style="view-transition-name: media-dowel-dome-connectors"><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/dome-hub-2v-six-way-86deaae2.jpg" alt=""></figure>
+<section class="block rule">
+<h2 class="label">Build log</h2>
+<article class="log-entry reveal"><div class="date">14 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-14-dowel-dome-connectors-published-on-github/index.html">Published on GitHub</a></h3><div class="prose"><ul><li>Public repository <a href="https://github.com/itsjute/dowel-dome-connectors">itsjute/dowel-dome-connectors</a> with the English generator, the Blender model and its CC0 textures.</li><li>The generator runs on GitHub Pages: <a href="https://itsjute.github.io/dowel-dome-connectors/">itsjute.github.io/dowel-dome-connectors</a>. Files download straight from the browser.</li><li>New icon: a stubby five-armed hub in mint on dark grey, with slimmer arms and less rounded ends.</li></ul>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">14 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-14-dowel-dome-connectors-flat-domes-and-smoother-hubs/index.html">Flat domes and smoother hubs</a></h3><div class="prose"><ul><li>Flat domes (caps lower than a hemisphere): the height steps follow the rings of hubs, so higher frequencies give finer steps. The height list shows height, diameter and hub count in metres, and the size can be set by the base &#216; instead of the sphere radius (e.g. 3V, &#216; 3.00 m, 0.85 m high, 26 hubs).</li><li>Hub meshes: socket and eyelet edges get a small 0.6 mm round, then the mesh is smoothed along the surface and projected back onto it. No more slanted triangles or slivers (before 0.1–0.2 % and 3.5 %), socket radius still 5.199–5.200 mm for a 10 mm dowel, meshes closed. Finer preview; the “Fine” export now uses a 0.45 mm grid.</li></ul>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">14 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-14-dowel-dome-connectors-generator-in-a-dark-studio-with-a-station-rail/index.html">Generator in a dark studio with a station rail</a></h3><div class="prose"><ul><li>Sketched five desktop layouts and picked a rail of stations next to a dark studio.</li><li>The rail is the tour: six stations (Shape, Dowel, Hubs, Eyelets, Cut, Export), visited ones are marked, and the camera flies along at every change.</li><li>Only the panel of the active station floats next to the dome, so everything fits on one screen without scrolling. Hubs and eyelets show a card for the selected hub type with a single STL download.</li></ul>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">13 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-13-dowel-dome-connectors-dome-generator-in-the-browser/index.html">Dome generator in the browser</a></h3><div class="prose"><ul><li>A Three.js web app as a 3D tour through the dome, hub types, struts and data package. Source: <code>docs/index.html</code>.</li><li>Geodesic domes 1V–6V with a choice of height, plus dodecahedron, cube, octahedron and tetrahedron. Identical hubs are grouped into types automatically (checked: 2V hemisphere 26 hubs / 65 struts, 3V 5/8 61 / 165, chord factors as in the tables).</li><li>The hubs are built in the browser the same way as in Blender (distance field, smooth blending, exact blind holes) and meshed with marching tetrahedra: closed and manifold, sockets true to 0.001 mm.</li><li>Optional eyelets for a canopy in every triangle corner, organically blended in; edge hubs only get eyelets where a triangle meets them.</li><li>Data package as a ZIP: one STL per hub type, cut list (CSV), parts list with shopping and cutting plan, parameters.</li></ul>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">13 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-13-dowel-dome-connectors-hubs-for-domes-and-polyhedra/index.html">Hubs for domes and polyhedra</a></h3><div class="prose"><figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/dome-hub-2v-five-way-56559434.jpg" alt="Five-way hub of a 2V dome" loading="lazy"><figcaption>Five-way hub of a 2V dome</figcaption></figure>
+<ul><li>New scene “Dome Hub” in <code>hardware/dowel-connectors.blend</code> with the node group <code>Dome Hub</code>. Same principle as the cross connector: core and sleeves blended softly, then exact blind holes with a stop.</li><li>The strut directions come from a reference solid: cube, octahedron, dodecahedron, icosahedron, geodesic 2V, geodesic 4V or a custom mesh (e.g. half a dome). “Hub” picks the hub; for 2V/4V, 0–11 are the five-way hubs.</li><li>The stop grows automatically with the smallest angle between the struts, so the sockets never cut into each other.</li><li>The info line in the modifier shows the strut count, smallest angle, stop and the dowel cut lengths for the set dome radius (edge length minus 2 &#215; stop), checked against the known chord formulas.</li><li>Tested: every template gives a closed mesh in about 1 s.</li></ul>
+<figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/dome-hub-2v-six-way-86deaae2.jpg" alt="Six-way hub of a 2V dome" loading="lazy"><figcaption>Six-way hub of a 2V dome</figcaption></figure>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">13 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-13-dowel-dome-connectors-bright-look-with-film-grain/index.html">Bright look with film grain</a></h3><div class="prose"><figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/cross-connector-fb9ba28e.jpg" alt="Cross connector in front of a sage backdrop" loading="lazy"><figcaption>Cross connector in front of a sage backdrop</figcaption></figure>
+<ul><li>Studio switched to high key: a plain matte sage cyclorama, large open soft boxes, a separate light for the backdrop, AgX “Base Contrast”.</li><li>Compositor group <code>Film_Grain</code> with the controls “Grain strength” and “Gradient strength”, acting on the background only (mask via object index 1 of the cyclorama).</li><li>White connector, light maple veneer for the dowels (Poly Haven <code>white_maple_veneer</code>), toned slightly warm like light beech, grain along the dowel.</li><li>The earlier dark look is kept locally as a separate file.</li></ul>
+<figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/cross-connector-detail-e6c098ca.jpg" alt="Close-up in the bright look" loading="lazy"><figcaption>Close-up in the bright look</figcaption></figure>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">13 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-13-dowel-dome-connectors-parametric-model-and-product-shots/index.html">Parametric model and product shots</a></h3><div class="prose"><figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/cross-connector-dark-5e651544.jpg" alt="Cross connector in a dark studio light" loading="lazy"><figcaption>Cross connector in a dark studio light</figcaption></figure>
+<ul><li>Geometry Nodes modifier <code>Cross Connector</code>: two sleeves with rounded ends and a bridge, blended through a distance field and turned into a mesh. The holes are only subtracted at the end as exact cylinders, so the shape never changes the fit.</li><li>Parameters: dowel A/B diameter, clearance, crossing angle, axis distance, wall thickness, sleeve lengths, end rounding, bridge radius, blend, voxel size. Default: 10 mm dowels, 0.2 mm clearance, 90&#176;.</li><li>Turn off “Show dowels” before exporting an STL.</li><li>Materials from CC0 textures (Poly Haven, ambientCG) in <code>hardware/textures</code>, plus a dark studio set with a product camera and a detail camera.</li></ul>
+<figure><img src="https://filedn.eu/lKw4chd2rA7bypMJaetBQB4/itsjute-lab/bilder/2026-12-13-rundholz-verbinder/cross-connector-dark-detail-6bd905ba.jpg" alt="Close-up of a socket" loading="lazy"><figcaption>Close-up of a socket</figcaption></figure>
+</div></div></article>
+<article class="log-entry reveal"><div class="date">13 Dec 2026</div><div class="log-main"><h3><a href="../../journal/2026-12-13-dowel-dome-connectors-project-started/index.html">Project started</a></h3><div class="prose"><ul><li><strong>Idea / goal:</strong> connectors for two crossing dowels, organically shaped and 3D printed</li><li><strong>Next step:</strong> test print, check the fit</li></ul>
+</div></div></article>
+</section>
+</article>
+</main>
+<footer class="site-footer">
+<span>© 2026 Julian · itsjute</span>
+<span>Updated 14 December 2026</span>
+</footer>
+</div>
+</body>
+</html>
