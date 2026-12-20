@@ -5,8 +5,15 @@
 <link href="https://itsjute.github.io/"/>
 <link rel="self" href="https://itsjute.github.io/feed.xml"/>
 <id>https://itsjute.github.io/</id>
-<updated>2026-12-14T00:00:00Z</updated>
+<updated>2026-12-20T00:00:00Z</updated>
 <author><name>Julian</name></author>
+<entry>
+<title>Dowel Dome Connectors: Doorways: remove single hubs</title>
+<link href="https://itsjute.github.io/journal/2026-12-20-dowel-dome-connectors-doorways-remove-single-hubs/"/>
+<id>https://itsjute.github.io/journal/2026-12-20-dowel-dome-connectors-doorways-remove-single-hubs/</id>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>New in the Shape station: Remove hubs. Click a hub in the 3D view and it goes, together with its struts; removed hubs stay as ghosts with their struts drawn as thin lines and come back with another click. Esc or “Done” …</summary>
+</entry>
 <entry>
 <title>Dowel Dome Connectors: Published on GitHub</title>
 <link href="https://itsjute.github.io/journal/2026-12-14-dowel-dome-connectors-published-on-github/"/>
